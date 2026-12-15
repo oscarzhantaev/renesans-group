@@ -6,7 +6,7 @@ Renesans Group provides repair, service, and spare parts for trucks and trailers
 
 <h3>🖼 Preview</h3>
 
-![1](https://github.com/oscar223Po/renesans-group/assets/99406219/dd0eb94a-cdef-4a7e-9f7d-82d91b86967c)
+![1](https://github.com/oscarzhantaev/renesans-group/assets/99406219/dd0eb94a-cdef-4a7e-9f7d-82d91b86967c)
 
 ---
 
